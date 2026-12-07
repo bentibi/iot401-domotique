@@ -1,5 +1,13 @@
 # IOT401 - Maison connectée sécurisée
 
+## En bref
+
+**Prototype IoT local et sécurisé.** Quatre capteurs Python simulés envoient leurs mesures à Mosquitto via MQTT v5 et mTLS. Des droits par topic limitent ce que chaque capteur peut publier, et un superviseur remonte les anomalies.
+
+- **Ma contribution :** développement et intégration dans le cadre du binôme, documentation du rendu et vérification des contrôles sur Ubuntu. Les contributions de l’équipe sont détaillées dans le dépôt.
+- **Résultat vérifié :** rejet sans certificat, refus d’écriture hors topic, alerte de capteur inconnu et alerte de température. Voir [les preuves](preuves/) et [les explications](docs/EXPLICATIONS.md).
+- **Périmètre :** démonstrateur académique avec capteurs simulés, sans matériel physique ni service cloud.
+
 Projet de domotique du module IOT401 à l'École 2600.  
 **Binôme :** Benjamin TIBI (`bentibi`) et Ilias EL HOUZI (`SaitamaDuBled`)  
 **Professeur :** Marouane El Moufid
